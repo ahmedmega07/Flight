@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>07217602-392f-4635-9ad1-662fd988dea5</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Flight.Application\Flight.Application.csproj" />
+    <ProjectReference Include="..\Flight.Domain\Flight.Domain.csproj" />
+    <ProjectReference Include="..\Flight.Infrastructure\Flight.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

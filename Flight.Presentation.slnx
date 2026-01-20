@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Flight.Application/Flight.Application.csproj" />
+  <Project Path="Flight.Domain/Flight.Domain.csproj" />
+  <Project Path="Flight.Infrastructure/Flight.Infrastructure.csproj" />
+  <Project Path="Flight.Presentation/Flight.Presentation.csproj" />
+  <Project Path="Flight.Tests/Flight.Tests.csproj" />
+</Solution>
